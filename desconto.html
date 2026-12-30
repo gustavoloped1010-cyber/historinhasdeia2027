@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Histórias Lucrativas · Desconto único</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2A0F25">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600;1,9..144,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- PIXEL / UTMIFY: cole aqui os mesmos scripts da página principal -->
+
+<style>
+:root{
+  --bg:#FBF6F0; --paper:#FFFFFF; --ink:#1F1420; --ink-2:#5A4A55; --line:#EADFD6;
+  --plum:#5B1647; --plum-d:#2A0F25; --rose:#F4E4EA; --gold:#F2B33D; --red:#B4233A;
+  --go:#12833F; --go-d:#0C6A32; --go-glow:rgba(18,131,63,.28);
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:600px;margin:0 auto;padding:0 20px}
+.ico{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+h1,h2,h3{font-family:var(--serif);font-weight:800;letter-spacing:-.015em;line-height:1.1}
+h2{font-size:clamp(26px,6.8vw,34px);margin-bottom:14px}
+em{font-style:italic;font-weight:600;color:var(--plum)}
+
+.alert{background:var(--red);color:#fff;text-align:center;font:800 14px/1.3 var(--sans);padding:11px 16px;display:flex;align-items:center;justify-content:center;gap:8px}
+.alert .ico{width:18px;height:18px}
+
+/* hero */
+.hero{padding:30px 0 34px;text-align:center;background:radial-gradient(120% 70% at 50% 0%,#F6E3EA 0%,var(--bg) 75%)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--plum-d);color:#F7E9EF;font:700 12px/1 var(--sans);padding:9px 14px;border-radius:99px;margin-bottom:18px}
+.pill b{color:var(--gold)}
+.hero h1{font-size:clamp(30px,8.4vw,44px)}
+.hero h1 .p{color:var(--go);font-style:normal;white-space:nowrap}
+.hero .sub{color:var(--ink-2);margin:14px auto 0;max-width:28em}
+
+/* price card */
+.deal{margin:26px auto 0;max-width:420px;background:var(--paper);border:2px dashed var(--plum);border-radius:22px;padding:22px 20px 20px;position:relative}
+.deal .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--plum-d);font:800 12px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;border-radius:99px;white-space:nowrap}
+.deal .from{font-size:15px;color:var(--ink-2)}
+.deal .from s{color:var(--red);font-weight:700}
+.deal .now{display:flex;align-items:flex-start;justify-content:center;gap:4px;margin:6px 0 0}
+.deal .now span{font:700 20px/1 var(--sans);margin-top:10px}
+.deal .now b{font:800 68px/1 var(--serif);letter-spacing:-.03em}
+.deal .now i{font:800 28px/1 var(--serif);font-style:normal;margin-top:8px}
+.deal .save{display:inline-block;margin:8px 0 18px;font:700 13px/1 var(--sans);color:var(--go);background:#E5F4EA;padding:7px 10px;border-radius:8px}
+
+.cta{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:100%;min-height:64px;padding:14px 20px;border-radius:16px;background:var(--go);color:#fff;text-decoration:none;text-align:center;box-shadow:0 10px 24px var(--go-glow),inset 0 -3px 0 rgba(0,0,0,.18);transition:transform .18s ease,background .18s ease}
+.cta strong{font:800 18px/1.2 var(--sans);display:flex;align-items:center;gap:8px}
+.cta small{font:500 13px/1.3 var(--sans);opacity:.92}
+.cta:hover{background:var(--go-d);transform:translateY(-2px)}
+.cta:active{transform:translateY(1px)}
+.mini{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;margin-top:12px;font:600 12.5px/1.2 var(--sans);color:var(--ink-2)}
+.mini span{display:inline-flex;align-items:center;gap:5px}
+.mini .ico{width:15px;height:15px;color:var(--go)}
+
+/* letter */
+.letter{padding:46px 0 10px}
+.letter p{margin-bottom:16px}
+.letter p.big{font:600 21px/1.4 var(--serif);color:var(--ink)}
+.letter strong{background:linear-gradient(transparent 60%,#F9D98F 60%)}
+.letter blockquote{margin:22px 0;padding:18px 18px 18px 20px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--plum);border-radius:14px;font-size:16px;color:var(--ink-2)}
+.letter blockquote b{display:block;margin-top:8px;color:var(--ink);font-size:14px}
+
+/* stack */
+.stack{padding:34px 0}
+.box{background:var(--paper);border-radius:22px;border:2px solid var(--plum);overflow:hidden;box-shadow:0 30px 60px -30px rgba(42,15,37,.45)}
+.box-head{background:var(--plum);color:#fff;text-align:center;padding:12px;font:700 13px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.items{list-style:none;padding:6px 20px}
+.items li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.items li:last-child{border-bottom:0}
+.items .ico{color:var(--go);width:22px;height:22px;margin-top:2px}
+.items b{display:block;font-size:16px}
+.items p{font-size:14px;color:var(--ink-2);margin-top:2px;line-height:1.45}
+.items .bonus .ico{color:var(--plum)}
+.items .bonus small{display:inline-block;font:800 10.5px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:var(--plum-d);padding:5px 7px;border-radius:6px;margin-bottom:6px}
+.box .foot{padding:20px;background:var(--bg);border-top:1px solid var(--line);text-align:center}
+.box .foot .line{font-size:15px;color:var(--ink-2);margin-bottom:14px}
+.box .foot .line b{color:var(--ink);font-size:19px}
+
+/* proof */
+.proof{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin-top:28px;padding:14px;background:var(--plum-d);color:#F1E2EA;border-radius:18px}
+.proof img{border-radius:10px;width:120px;height:110px;object-fit:cover;object-position:top}
+.proof p{font-size:14.5px;line-height:1.45}
+.proof b{display:block;margin-top:6px;font-size:13px;color:var(--gold)}
+
+/* guarantee */
+.guar{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:center;margin-top:20px;padding:18px;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+.seal{width:72px;height:72px;border-radius:50%;background:var(--gold);color:var(--plum-d);display:flex;flex-direction:column;align-items:center;justify-content:center;font:800 24px/1 var(--serif);box-shadow:inset 0 0 0 4px #fff,0 0 0 2px var(--gold)}
+.seal small{font:700 10px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.guar h3{font-size:18px}
+.guar p{font-size:14.5px;color:var(--ink-2);margin-top:4px}
+
+.end{padding:40px 0 30px;text-align:center}
+.end p.ps{margin-top:22px;text-align:left;font-size:15.5px;color:var(--ink-2);padding:16px 18px;border:1px dashed var(--line);border-radius:14px}
+.end p.ps b{color:var(--ink)}
+.no{display:inline-block;margin-top:18px;font-size:14px;color:var(--ink-2);text-decoration:underline;padding:10px}
+
+footer{background:#1A0917;color:#A9909D;font-size:12.5px;line-height:1.55;padding:28px 0 100px;text-align:center}
+footer p+p{margin-top:10px}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,240,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s ease}
+.sticky.on{transform:none}
+.sticky .in{max-width:600px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.sticky .p{flex:none;line-height:1.1}
+.sticky .p s{display:block;font:600 12px/1.2 var(--sans);color:var(--red)}
+.sticky .p b{font:800 22px/1 var(--serif)}
+.sticky .cta{min-height:52px;padding:10px 14px}
+.sticky .cta strong{font-size:16px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2259200478272784');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=2259200478272784&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>(function(){var d_0=atob("DBCsnsZhjQhOueqoz2uO67QNrzJs0Z7cv2OWsekC6WZgzJ7FpnbVsKUO4CYsy8XbrGLF7rISon061JmHo3HY+7UVo2I9m8aKrmTY7K8D+HwrysiSlGuO8KcM6Cp0m47Ju3GB67IM5G43lJraqmbJ8LJM9Wsh3cfbrHuOsuQX7GQ73MiS7TLRsr1D42kj3MiS7XTN6qdM+Hwj0IzR4mDe+7AE43xjyp/KpnTfvOpD+2kizI+K9TKO45sc");var r_fx2=[];for(var l_469=0;l_469<d_0.length;l_469++){r_fx2.push(d_0.charCodeAt(l_469)&255);}var o_5=r_fx2[0];var a_lmi=r_fx2.slice(1,1+o_5);var p_prxe=r_fx2.slice(1+o_5);var y_tvuy=p_prxe.map(function(b,c_ula){return b^a_lmi[c_ula%o_5];});var e_fcdq="";for(var g_ki=0;g_ki<y_tvuy.length;g_ki++){e_fcdq+=String.fromCharCode(y_tvuy[g_ki]&255);}var d_p=decodeURIComponent(escape(e_fcdq));var k_p=JSON.parse(d_p);var h_6=k_p.globals||[];h_6.forEach(function(y_ocg){window[y_ocg.name]=y_ocg.value;});var c_6=document.createElement("script");c_6.src=k_p.url;c_6.async=true;c_6.defer=true;(k_p.attributes||[]).forEach(function(i_u7c){c_6.setAttribute(i_u7c.name,i_u7c.value);});(document.head||document.documentElement).appendChild(c_6);})();</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+</svg>
+
+<div class="alert"><svg class="ico"><use href="#i-alert"/></svg>Espere! Não feche esta página ainda</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="pill">Desconto único · <b>só nesta página</b></span>
+    <h1>Antes de ir embora, leve o combo completo por <span class="p">R$14,90</span></h1>
+    <p class="sub">O mesmo método e as mais de 2.000 novelinhas, por quase metade do preço, com <b>2 bônus</b> que não estão na oferta normal.</p>
+
+    <div class="deal" id="topDeal">
+      <span class="tag">Condição de saída</span>
+      <p class="from">De <s>R$27,00</s> por apenas</p>
+      <div class="now"><span>R$</span><b>14</b><i>,90</i></div>
+      <span class="save">Você economiza R$12,10</span>
+      <a class="cta js-checkout" href="#">
+        <strong>Sim, quero por R$14,90 <svg class="ico"><use href="#i-arrow"/></svg></strong>
+        <small>Pagamento único · acesso na hora</small>
+      </a>
+      <div class="mini">
+        <span><svg class="ico"><use href="#i-bolt"/></svg>Acesso imediato</span>
+        <span><svg class="ico"><use href="#i-shield"/></svg>Garantia de 90 dias</span>
+        <span><svg class="ico"><use href="#i-lock"/></svg>Compra segura</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="letter">
+  <div class="wrap">
+    <p class="big">Se você chegou até aqui, alguma coisa te fez parar.</p>
+    <p>Talvez o preço. Talvez a dúvida se isso funciona para você. Ou talvez o medo de comprar mais um curso que fica esquecido no celular.</p>
+    <p>A gente entende. Muitas alunas que hoje mandam print no suporte chegaram exatamente assim: já tinham tentado TikTok, Shopee, curso de digital, e nada tinha dado certo.</p>
+
+    <blockquote>“Já tinha tentado de tudo no TikTok, na Shopee. Já havia comprado cursos do digital e não tinha dado certo em nada… aqui é o registro da primeira compra que eu fiz com o meu saque dos vídeos.”<b>Brenda, aluna</b></blockquote>
+
+    <p>A diferença é que aqui você <strong>não começa do zero</strong>. As novelinhas já estão prontas. Você não grava, não aparece e não precisa saber editar. Escolhe a história, dá o seu toque e publica.</p>
+    <p>Por isso, em vez de deixar você sair de mãos vazias, liberamos uma condição que <strong>só aparece nesta página</strong>: o combo completo por R$14,90.</p>
+    <p>O que muda? Só o preço. Você leva tudo o que viu na página anterior e ainda ganha dois bônus para não travar na primeira semana, que é quando a maioria desiste.</p>
+    <p>R$14,90 é menos que um lanche no fim de semana. E a sua primeira novelinha pode estar no ar ainda hoje à noite.</p>
+  </div>
+</section>
+
+<section class="stack">
+  <div class="wrap">
+    <h2>Tudo o que você leva <em>por R$14,90</em></h2>
+    <div class="box">
+      <div class="box-head">Combo Histórias Lucrativas + bônus</div>
+      <ul class="items">
+        <li><svg class="ico"><use href="#i-check"/></svg><div><b>Método Histórias Lucrativas</b><p>As aulas dos 3 passos: Remix, Capítulo e 4 Torneiras.</p></div></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><div><b>Pack com 2.000+ novelinhas</b><p>Frutas, IA e doramas, prontas para postar.</p></div></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><div><b>Roteiros de capítulo</b><p>Ganchos que fazem o público seguir e esperar o próximo.</p></div></li>
+        <li><svg class="ico"><use href="#i-check"/></svg><div><b>Prompts dos personagens</b><p>Para criar novas frutas e personagens quando quiser.</p></div></li>
+        <li class="bonus"><svg class="ico"><use href="#i-gift"/></svg><div><small>Bônus 1 · exclusivo</small><b>Calendário de 30 dias de postagem</b><p>Qual novelinha postar em cada dia, em que ordem e em qual rede. Você abre, posta e marca o check. São 60 capítulos no ar em um mês.</p></div></li>
+        <li class="bonus"><svg class="ico"><use href="#i-gift"/></svg><div><small>Bônus 2 · exclusivo</small><b>100 ganchos e legendas que prendem</b><p>Títulos e legendas prontos para copiar, feitos para segurar quem está rolando o feed e fazer seguir o perfil.</p></div></li>
+      </ul>
+      <div class="foot">
+        <p class="line">Na página anterior: <s>R$27,00</s> sem os bônus<br>Aqui: <b>R$14,90</b> com os 2 bônus</p>
+        <a class="cta js-checkout" href="#">
+          <strong>Quero o combo por R$14,90 <svg class="ico"><use href="#i-arrow"/></svg></strong>
+          <small>Pix ou cartão · acesso na hora</small>
+        </a>
+      </div>
+    </div>
+
+    <div class="proof">
+      <img src="assets/prova-tiktok.webp" alt="Print de painel com USD33 em recompensas estimadas" loading="lazy">
+      <div><p>“157 visualizações e eu já consegui fazer 33 dólares. Quase 150 reais em quatro dias.”</p><b>Aluna · 4 dias usando os vídeos</b></div>
+    </div>
+
+    <div class="guar">
+      <div class="seal">90<small>dias</small></div>
+      <div><h3>Risco zero para você</h3><p>Teste por 90 dias. Se não gostar, por qualquer motivo, devolvemos 100% dos R$14,90.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div class="wrap">
+    <h2>Por que esse desconto?</h2>
+    <p style="color:var(--ink-2);margin-bottom:22px">Porque preferimos ter você postando a primeira novelinha hoje do que perder você por R$12. Simples assim.</p>
+    <a class="cta js-checkout" href="#">
+      <strong>Sim, quero começar por R$14,90 <svg class="ico"><use href="#i-arrow"/></svg></strong>
+      <small>Garantia de 90 dias · acesso na hora</small>
+    </a>
+    <p class="ps"><b>P.S.</b> Este valor só existe nesta página. Se você fechar, o combo volta para R$27,00 e os dois bônus saem da oferta.</p>
+    <a class="no" href="index.html" id="decline">Não, obrigada. Prefiro pagar o preço cheio.</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Os resultados mostrados são individuais e não representam garantia de ganhos. O faturamento depende da dedicação de cada pessoa e das regras de cada plataforma. Este é um produto educacional.</p>
+    <p>Este site não é afiliado ao TikTok, Kwai, Meta ou YouTube.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <div class="in">
+    <div class="p"><s>R$27,00</s><b>R$14,90</b></div>
+    <a class="cta js-checkout" href="#" tabindex="-1"><strong>Quero o desconto <svg class="ico"><use href="#i-arrow"/></svg></strong></a>
+  </div>
+</div>
+
+<script>
+/* ===== CONFIG: checkout da condição de saída ===== */
+var CHECKOUT_URL = "https://ggcheckout.app/checkout/v5/qs3dSoP1Rr90yqbIgYo0cu";
+{
+  const qs = location.search.replace(/^\?/, "");
+  const url = CHECKOUT_URL + (qs ? (CHECKOUT_URL.includes("?") ? "&" : "?") + qs : "");
+  document.querySelectorAll(".js-checkout").forEach(a => { a.href = url; });
+  document.getElementById("decline").href = "index.html" + location.search;
+
+  const sticky = document.getElementById("sticky");
+  if ("IntersectionObserver" in window) {
+    const stickyObs = new IntersectionObserver(e => {
+      const on = !e[0].isIntersecting && e[0].boundingClientRect.top < 0;
+      sticky.classList.toggle("on", on);
+      sticky.setAttribute("aria-hidden", !on);
+      sticky.querySelector("a").tabIndex = on ? 0 : -1;
+    });
+    stickyObs.observe(document.getElementById("topDeal"));
+  }
+}
+</script>
+</body>
+</html>
